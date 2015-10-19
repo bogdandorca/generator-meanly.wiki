@@ -1,3 +1,5 @@
+## Build
+
 ##### gulp
 * *noflag*
   * builds the project for **development** and starts the server.
@@ -57,3 +59,16 @@ Injects the local **CSS**, **JS** and **bower** into the template.
 ##### gulp server
 
 Runs **nodemon**.
+
+## Test
+
+##### Environment
+In order to run the test suite, you'll need Karma
+
+1. Karma - *npm install -g karma-cli*
+
+##### gulp test
+* *noflag*
+  * continuously runs the test suite on every client JS change
+* *--once*
+  * runs the test suite only once
