@@ -1,8 +1,14 @@
 This project has two available structures:
- - [MVC](#MVC Structure)
+ - [MVC](#mvc-structure)
  - [Modules](#modular)
 
 #### MVC Structure
+
+The elements in the client and server application are split per component type.
+The Angular client will have: controller, directives, services and filters.
+On the server, the components will be split into: models, views and controller.
+
+This is not recommended for larger projects as the difficulty of finding the components in the bundle will be harder as the project grows.
 
 ```
 ├── gulp_tasks              - Gulp task functions, split by functionality: styles.js, server.js, etc.
@@ -38,6 +44,10 @@ This project has two available structures:
 ```
 
 #### Modular Structure
+
+This project structure divides the components per functionality.
+Each module will contains only it's own functional elements.
+
 ```
 ├── gulp_tasks              - Gulp task functions, split by functionality: styles.js, server.js, etc.
 │
