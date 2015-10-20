@@ -1,3 +1,4 @@
+```
 ├── gulp_tasks              - Gulp task functions, split by functionality: styles.js, server.js, etc.
 │
 ├── public
@@ -16,3 +17,4 @@
     ├── config              - Environment configuration folder
     │
     └── views               - Server rendered views
+```
