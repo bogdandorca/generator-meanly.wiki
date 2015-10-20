@@ -1,0 +1,9 @@
+## Version 0
+
+#### Version 0.3 (Alpha)
+
+ - MongoDB option added for the project
+
+#### Version 0.2 (Alpha)
+
+ - Functional generator
