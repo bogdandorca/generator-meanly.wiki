@@ -1,5 +1,10 @@
 ## Version 0
 
+#### Version 0.4 (Alpha)
+
+ - Project Structure option added
+ - Reorganized the generated files
+
 #### Version 0.3 (Alpha)
 
  - MongoDB option added for the project
