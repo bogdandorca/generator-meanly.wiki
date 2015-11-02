@@ -1,5 +1,9 @@
 ## Version 0
 
+#### Version 0.5 (Beta)
+
+ - Project tested on most of the use cases
+
 #### Version 0.4 (Alpha)
 
  - Project Structure option added
