@@ -3,6 +3,7 @@
 #### Version 0.5 (Beta)
 
  - Project tested on most of the use cases
+ - Resolved issues that appeared while testing
 
 #### Version 0.4 (Alpha)
 
